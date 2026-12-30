@@ -1,0 +1,33 @@
+# myGIThub
+
+[![Read in English](https://img.shields.io/badge/Read_in-English-2ea44f)](README.md)
+
+Sua biblioteca do GitHub em visual de livros.
+
+Abra: https://gazzire.github.io/myGIThub/
+
+Cada pessoa entra com o nome de usuário do GitHub dela, sem senha e sem chave, e vê os repositórios públicos dela como livros numa estante escura, com destaque, fileiras e capas coloridas. Dá para buscar, salvar favoritos no próprio aparelho e abrir cada livro no GitHub.
+
+## Como usar
+
+1. Abra a página do aplicativo.
+2. Digite seu nome de usuário do GitHub.
+3. Toque em Entrar na minha biblioteca.
+4. Toque num livro para ver a ficha, favoritar ou abrir no GitHub.
+
+Nas próximas vezes, neste aparelho, a biblioteca abre sozinha. Para mudar, toque em Trocar de usuário. O site abre em inglês e tem um botão para português.
+
+Os favoritos ficam salvos no aparelho de cada pessoa, separados por nome de usuário. Nada é enviado para servidor nosso: a leitura é feita direto na parte pública do GitHub.
+
+## Arquivos
+
+- `index.html`: a página.
+- `estilo.css`: o visual escuro de estante de livros.
+- `aplicativo.js`: entrada pelo usuário, leitura dos repositórios, favoritos, busca, ficha e idiomas.
+
+## Testes
+
+```
+node --test test_entrada.mjs test_idioma.mjs
+python -m unittest test_estilo
+```

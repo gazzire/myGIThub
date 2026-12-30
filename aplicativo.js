@@ -1,5 +1,90 @@
 "use strict";
 
+const textos = {
+  en: {
+    pagina: "myGIThub, your GitHub library",
+    busca: "Search a book on the shelf",
+    sair: "Switch user",
+    titulo: "Your GitHub library",
+    apresentacao: "Enter your GitHub username, no password and no key. Your public repositories become books on a shelf, and your favorites stay on this device.",
+    rotulo: "GitHub username",
+    exemplo: "example: gazzire",
+    entrar: "Enter my library",
+    fechar: "Close details",
+    abrirGitHub: "Open on GitHub",
+    rodape: "myGIThub, your GitHub library. Favorites saved on this device only.",
+    abrindo: "Opening your library...",
+    erro404: "User not found on GitHub. Check the name and try again.",
+    erro403: "GitHub asked for a pause in public requests. Wait a few minutes and try again.",
+    erro: "Could not read the library right now. Try again shortly.",
+    favorito: "★ favorite",
+    livro: "book",
+    semDescricao: "No description",
+    abrirFicha: "Open details of {nome}",
+    bibliotecaDe: "Library of {usuario}",
+    verFicha: "View details",
+    destaque: "Featured book on your shelf.",
+    favoritos: "My favorites",
+    recentes: "Recently updated",
+    comEstrela: "Starred",
+    todos: "All my books",
+    livrosEm: "Books in {lingua}",
+    semLinguagem: "No language set",
+    contagem: "{n} book(s) on the shelf of {usuario}.",
+    nada: "No book found for this search.",
+    detalhes: "Author: {autor} | Stars: {estrelas} | Language: {lingua} | Created on {criado} | Updated on {atualizado}",
+    naoMarcada: "not set",
+    tirar: "★ Remove from favorites",
+    salvar: "☆ Save to favorites",
+    data: "en-US",
+    outro: "Português"
+  },
+  pt: {
+    pagina: "myGIThub, sua biblioteca do GitHub",
+    busca: "Buscar livro na estante",
+    sair: "Trocar de usuário",
+    titulo: "Sua biblioteca do GitHub",
+    apresentacao: "Entre com seu nome de usuário do GitHub, sem senha e sem chave. Seus repositórios públicos viram livros numa estante, e seus favoritos ficam salvos neste aparelho.",
+    rotulo: "Nome de usuário do GitHub",
+    exemplo: "exemplo: gazzire",
+    entrar: "Entrar na minha biblioteca",
+    fechar: "Fechar ficha",
+    abrirGitHub: "Abrir no GitHub",
+    rodape: "myGIThub, sua biblioteca do GitHub. Favoritos salvos só neste aparelho.",
+    abrindo: "Abrindo sua biblioteca...",
+    erro404: "Usuário não achado no GitHub. Confira o nome e tente de novo.",
+    erro403: "O GitHub pediu uma pausa nas consultas públicas. Espere alguns minutos e tente de novo.",
+    erro: "Não consegui ler a biblioteca agora. Tente de novo em instantes.",
+    favorito: "★ favorito",
+    livro: "livro",
+    semDescricao: "Sem descrição",
+    abrirFicha: "Abrir ficha de {nome}",
+    bibliotecaDe: "Biblioteca de {usuario}",
+    verFicha: "Ver ficha",
+    destaque: "Livro em destaque na sua estante.",
+    favoritos: "Meus favoritos",
+    recentes: "Atualizados há pouco",
+    comEstrela: "Com estrela",
+    todos: "Todos os meus livros",
+    livrosEm: "Livros em {lingua}",
+    semLinguagem: "Sem linguagem marcada",
+    contagem: "{n} livro(s) na estante de {usuario}.",
+    nada: "Nenhum livro achado com essa busca.",
+    detalhes: "Autor: {autor} | Estrelas: {estrelas} | Linguagem: {lingua} | Criado em {criado} | Atualizado em {atualizado}",
+    naoMarcada: "não marcada",
+    tirar: "★ Tirar dos favoritos",
+    salvar: "☆ Salvar nos favoritos",
+    data: "pt-BR",
+    outro: "English"
+  }
+};
+
+let idioma = localStorage.getItem("mygithub-idioma") === "pt" ? "pt" : "en";
+
+function t(chave, valores = {}) {
+  return textos[idioma][chave].replace(/\{(\w+)\}/g, (_, nome) => valores[nome]);
+}
+
 const telaEntrada = document.getElementById("tela-entrada");
 const telaBiblioteca = document.getElementById("tela-biblioteca");
 const avisoEntrada = document.getElementById("aviso-entrada");
@@ -54,7 +139,7 @@ function alternarFavorito(livro) {
 }
 
 function textoData(valor) {
-  return new Date(valor).toLocaleDateString("pt-BR");
+  return new Date(valor).toLocaleDateString(t("data"));
 }
 
 function criarLivro(livro) {
@@ -62,17 +147,17 @@ function criarLivro(livro) {
   const botao = document.createElement("button");
   botao.className = "livro";
   botao.type = "button";
-  botao.setAttribute("aria-label", "Abrir ficha de " + livro.name);
+  botao.setAttribute("aria-label", t("abrirFicha", { nome: livro.name }));
   botao.innerHTML = `
     <span class="capa" style="background:linear-gradient(150deg, ${brilho}, ${fundo} 72%)">
-      <span class="selo">${ehFavorito(livro) ? "★ favorito" : (livro.language || "livro")}</span>
+      <span class="selo">${ehFavorito(livro) ? t("favorito") : (livro.language || t("livro"))}</span>
       <span class="titulo"></span>
       <span class="autor"></span>
     </span>
     <span class="legenda"></span>`;
   botao.querySelector(".titulo").textContent = livro.name;
   botao.querySelector(".autor").textContent = livro.owner.login;
-  botao.querySelector(".legenda").textContent = livro.description || "Sem descrição";
+  botao.querySelector(".legenda").textContent = livro.description || t("semDescricao");
   botao.addEventListener("click", () => abrirFicha(livro));
   return botao;
 }
@@ -96,13 +181,13 @@ function desenharDestaque(livro) {
   destaque.style.setProperty("--fundo-destaque", `linear-gradient(120deg, ${fundo}, ${brilho})`);
   destaque.innerHTML = `
     <div>
-      <p>Biblioteca de ${usuarioAtual}</p>
+      <p>${t("bibliotecaDe", { usuario: usuarioAtual })}</p>
       <h2></h2>
       <p class="descricao"></p>
-      <button type="button" class="botao-destaque">Ver ficha</button>
+      <button type="button" class="botao-destaque">${t("verFicha")}</button>
     </div>`;
   destaque.querySelector("h2").textContent = livro.name;
-  destaque.querySelector(".descricao").textContent = livro.description || "Livro em destaque na sua estante.";
+  destaque.querySelector(".descricao").textContent = livro.description || t("destaque");
   destaque.querySelector("button").addEventListener("click", () => abrirFicha(livro));
 }
 
@@ -118,28 +203,28 @@ function desenharBiblioteca(busca) {
   const comEstrela = [...visiveis].sort((a, b) => b.stargazers_count - a.stargazers_count).filter((livro) => livro.stargazers_count > 0);
   const porLinguagem = {};
   visiveis.forEach((livro) => {
-    const lingua = livro.language || "Sem linguagem marcada";
+    const lingua = livro.language || t("semLinguagem");
     (porLinguagem[lingua] = porLinguagem[lingua] || []).push(livro);
   });
   [
-    criarFileira("Meus favoritos", favoritos),
-    criarFileira("Atualizados há pouco", recentes),
-    criarFileira("Com estrela", comEstrela),
-    criarFileira("Todos os meus livros", visiveis),
-    ...Object.keys(porLinguagem).sort().map((lingua) => criarFileira("Livros em " + lingua, porLinguagem[lingua]))
+    criarFileira(t("favoritos"), favoritos),
+    criarFileira(t("recentes"), recentes),
+    criarFileira(t("comEstrela"), comEstrela),
+    criarFileira(t("todos"), visiveis),
+    ...Object.keys(porLinguagem).sort().map((lingua) => criarFileira(t("livrosEm", { lingua }), porLinguagem[lingua]))
   ].forEach((fileira) => { if (fileira) fileiras.appendChild(fileira); });
   avisoBiblioteca.textContent = visiveis.length
-    ? visiveis.length + " livro(s) na estante de " + usuarioAtual + "."
-    : "Nenhum livro achado com essa busca.";
+    ? t("contagem", { n: visiveis.length, usuario: usuarioAtual })
+    : t("nada");
 }
 
 async function buscarLivros(usuario) {
   const todos = [];
   for (let pagina = 1; pagina <= 10; pagina++) {
     const resposta = await fetch("https://api.github.com/users/" + encodeURIComponent(usuario) + "/repos?per_page=100&page=" + pagina + "&sort=updated");
-    if (resposta.status === 404) throw new Error("Usuário não achado no GitHub. Confira o nome e tente de novo.");
-    if (resposta.status === 403) throw new Error("O GitHub pediu uma pausa nas consultas públicas. Espere alguns minutos e tente de novo.");
-    if (!resposta.ok) throw new Error("Não consegui ler a biblioteca agora. Tente de novo em instantes.");
+    if (resposta.status === 404) throw new Error(t("erro404"));
+    if (resposta.status === 403) throw new Error(t("erro403"));
+    if (!resposta.ok) throw new Error(t("erro"));
     const lote = await resposta.json();
     todos.push(...lote);
     if (lote.length < 100) break;
@@ -148,7 +233,7 @@ async function buscarLivros(usuario) {
 }
 
 async function entrar(usuario) {
-  avisoEntrada.textContent = "Abrindo sua biblioteca...";
+  avisoEntrada.textContent = t("abrindo");
   livros = await buscarLivros(usuario);
   usuarioAtual = usuario;
   localStorage.setItem("mygithub-ultimo-usuario", usuario);
@@ -164,20 +249,23 @@ function preencherFicha(livro) {
   const [fundo, brilho] = corDoLivro(livro.name);
   const capa = document.getElementById("ficha-capa");
   capa.style.background = `linear-gradient(150deg, ${brilho}, ${fundo} 72%)`;
-  capa.innerHTML = `<span class="selo">${livro.language || "livro"}</span><strong style="font-size:28px"></strong><span></span>`;
+  capa.innerHTML = `<span class="selo">${livro.language || t("livro")}</span><strong style="font-size:28px"></strong><span></span>`;
   capa.querySelector("strong").textContent = livro.name;
   capa.querySelector("span:last-child").textContent = livro.owner.login;
   document.getElementById("ficha-titulo").textContent = livro.name;
-  document.getElementById("ficha-descricao").textContent = livro.description || "Sem descrição.";
+  document.getElementById("ficha-descricao").textContent = livro.description || t("semDescricao") + ".";
   document.getElementById("ficha-detalhes").textContent =
-    "Autor: " + livro.owner.login + " | Estrelas: " + livro.stargazers_count +
-    " | Linguagem: " + (livro.language || "não marcada") +
-    " | Criado em " + textoData(livro.created_at) +
-    " | Atualizado em " + textoData(livro.updated_at);
+    t("detalhes", {
+      autor: livro.owner.login,
+      estrelas: livro.stargazers_count,
+      lingua: livro.language || t("naoMarcada"),
+      criado: textoData(livro.created_at),
+      atualizado: textoData(livro.updated_at)
+    });
   const abrir = document.getElementById("ficha-abrir");
   abrir.href = livro.html_url;
   const favorito = document.getElementById("ficha-favorito");
-  favorito.textContent = ehFavorito(livro) ? "★ Tirar dos favoritos" : "☆ Salvar nos favoritos";
+  favorito.textContent = ehFavorito(livro) ? t("tirar") : t("salvar");
   favorito.onclick = () => alternarFavorito(livro);
 }
 
@@ -222,6 +310,26 @@ document.getElementById("ficha").addEventListener("click", (evento) => {
 document.addEventListener("keydown", (evento) => {
   if (evento.key === "Escape") fecharFicha();
 });
+
+function aplicarIdioma() {
+  document.documentElement.lang = idioma === "pt" ? "pt-BR" : "en";
+  document.title = t("pagina");
+  document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
+  document.querySelectorAll("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
+  document.getElementById("botao-idioma").textContent = t("outro");
+}
+
+document.getElementById("botao-idioma").addEventListener("click", () => {
+  idioma = idioma === "en" ? "pt" : "en";
+  localStorage.setItem("mygithub-idioma", idioma);
+  aplicarIdioma();
+  avisoEntrada.textContent = "";
+  if (usuarioAtual) desenharBiblioteca(campoBusca.value);
+  if (livroAberto) preencherFicha(livroAberto);
+});
+
+aplicarIdioma();
 
 const ultimoUsuario = localStorage.getItem("mygithub-ultimo-usuario");
 if (ultimoUsuario) {
