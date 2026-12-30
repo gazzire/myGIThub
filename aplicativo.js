@@ -211,6 +211,8 @@ botaoSair.addEventListener("click", () => {
   formBusca.hidden = true;
   botaoSair.hidden = true;
   avisoEntrada.textContent = "";
+  localStorage.removeItem("mygithub-ultimo-usuario");
+  document.getElementById("campo-usuario").value = "";
 });
 
 document.getElementById("ficha-fechar").addEventListener("click", fecharFicha);
@@ -222,4 +224,9 @@ document.addEventListener("keydown", (evento) => {
 });
 
 const ultimoUsuario = localStorage.getItem("mygithub-ultimo-usuario");
-if (ultimoUsuario) document.getElementById("campo-usuario").value = ultimoUsuario;
+if (ultimoUsuario) {
+  document.getElementById("campo-usuario").value = ultimoUsuario;
+  entrar(ultimoUsuario)
+    .then(() => { avisoEntrada.textContent = ""; })
+    .catch((erro) => { avisoEntrada.textContent = erro.message; });
+}
