@@ -1,30 +1,31 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>myGIThub, sua biblioteca do GitHub</title>
-<meta name="description" content="Entre com seu nome de usuário do GitHub e veja seus repositórios como livros numa estante.">
+<title>myGIThub, your GitHub library</title>
+<meta name="description" content="Enter your GitHub username and see your repositories as books on a shelf.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <header class="topo">
   <div class="marca">my<span>Git</span>hub</div>
   <form id="form-busca" class="busca" hidden>
-    <input id="campo-busca" type="search" placeholder="Buscar livro na estante" aria-label="Buscar livro na estante">
+    <input id="campo-busca" type="search" placeholder="Search a book on the shelf" aria-label="Search a book on the shelf" data-i18n-placeholder="busca" data-i18n-aria="busca">
   </form>
-  <button id="botao-sair" class="botao-claro" hidden>Trocar de usuário</button>
+  <button id="botao-idioma" class="botao-claro idioma" type="button">Português</button>
+  <button id="botao-sair" class="botao-claro" data-i18n="sair" hidden>Switch user</button>
 </header>
 
 <main>
   <section id="tela-entrada" class="entrada">
-    <h1>Sua biblioteca do GitHub</h1>
-    <p>Entre com seu nome de usuário do GitHub, sem senha e sem chave. Seus repositórios públicos viram livros numa estante, e seus favoritos ficam salvos neste aparelho.</p>
+    <h1 data-i18n="titulo">Your GitHub library</h1>
+    <p data-i18n="apresentacao">Enter your GitHub username, no password and no key. Your public repositories become books on a shelf, and your favorites stay on this device.</p>
     <form id="form-entrada">
-      <label for="campo-usuario">Nome de usuário do GitHub</label>
+      <label for="campo-usuario" data-i18n="rotulo">GitHub username</label>
       <div class="linha-entrada">
-        <input id="campo-usuario" type="text" placeholder="exemplo: gazzire" autocomplete="username" required>
-        <button type="submit" class="botao-destaque">Entrar na minha biblioteca</button>
+        <input id="campo-usuario" type="text" placeholder="example: gazzire" data-i18n-placeholder="exemplo" autocomplete="username" required>
+        <button type="submit" class="botao-destaque" data-i18n="entrar">Enter my library</button>
       </div>
     </form>
     <p id="aviso-entrada" class="aviso" role="status"></p>
@@ -39,21 +40,21 @@
 
 <div id="ficha" class="ficha-fundo" hidden>
   <article class="ficha" role="dialog" aria-modal="true" aria-labelledby="ficha-titulo">
-    <button id="ficha-fechar" class="ficha-fechar" aria-label="Fechar ficha">×</button>
+    <button id="ficha-fechar" class="ficha-fechar" aria-label="Close details" data-i18n-aria="fechar">×</button>
     <div id="ficha-capa" class="ficha-capa"></div>
     <div class="ficha-corpo">
       <h2 id="ficha-titulo"></h2>
       <p id="ficha-descricao"></p>
       <p id="ficha-detalhes" class="detalhes"></p>
       <div class="ficha-acoes">
-        <a id="ficha-abrir" class="botao-destaque" target="_blank" rel="noopener">Abrir no GitHub</a>
+        <a id="ficha-abrir" class="botao-destaque" target="_blank" rel="noopener" data-i18n="abrirGitHub">Open on GitHub</a>
         <button id="ficha-favorito" class="botao-claro"></button>
       </div>
     </div>
   </article>
 </div>
 
-<footer class="rodape">myGIThub, sua biblioteca do GitHub. Favoritos salvos só neste aparelho.</footer>
+<footer class="rodape" data-i18n="rodape">myGIThub, your GitHub library. Favorites saved on this device only.</footer>
 <script src="aplicativo.js"></script>
 </body>
 </html>

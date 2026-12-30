@@ -14,6 +14,8 @@ async function abrir(salvo) {
     querySelector: criar, appendChild() {}, append() {}, setAttribute() {},
   });
   const document = {
+    documentElement: {},
+    querySelectorAll: () => [],
     getElementById: (id) => (elementos[id] ??= criar()),
     createElement: criar,
     addEventListener() {},
