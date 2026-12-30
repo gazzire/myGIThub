@@ -201,7 +201,7 @@ document.getElementById("form-entrada").addEventListener("submit", async (evento
 });
 
 formBusca.addEventListener("submit", (evento) => evento.preventDefault());
-// busca entra no próximo pedaço
+campoBusca.addEventListener("input", () => desenharBiblioteca(campoBusca.value));
 
 botaoSair.addEventListener("click", () => {
   usuarioAtual = "";
