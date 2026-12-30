@@ -40,7 +40,9 @@ function salvarFavoritos(favoritos) {
   localStorage.setItem(chaveFavoritos(), JSON.stringify([...favoritos]));
 }
 
-function ehFavorito(livro) { return false; }
+function ehFavorito(livro) {
+  return lerFavoritos().has(livro.full_name);
+}
 
 function alternarFavorito(livro) {
   const favoritos = lerFavoritos();
@@ -199,7 +201,7 @@ document.getElementById("form-entrada").addEventListener("submit", async (evento
 });
 
 formBusca.addEventListener("submit", (evento) => evento.preventDefault());
-campoBusca.addEventListener("input", () => desenharBiblioteca(campoBusca.value));
+// busca entra no próximo pedaço
 
 botaoSair.addEventListener("click", () => {
   usuarioAtual = "";
