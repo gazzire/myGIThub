@@ -29,6 +29,8 @@ Sem internet, ou quando o GitHub pede pausa, o aviso aparece no idioma escolhido
 
 No celular, a busca fica numa linha própria, na largura da tela.
 
+A ficha do livro rola quando não cabe na tela.
+
 ## Arquivos
 
 - `index.html`: a página.

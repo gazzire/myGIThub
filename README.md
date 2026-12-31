@@ -29,6 +29,8 @@ With no connection, or when GitHub asks for a pause, the notice shows in the cho
 
 On phones, the search box has its own full-width row.
 
+The book details scroll when they do not fit on screen.
+
 ## Files
 
 - `index.html`: the page.

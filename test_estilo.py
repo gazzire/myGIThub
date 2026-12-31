@@ -21,6 +21,11 @@ class TestEstilo(unittest.TestCase):
         css = Path(__file__).with_name("estilo.css").read_text(encoding="utf-8")
         self.assertIn(".busca { order: 3; flex-basis: 100%;", css.split("@media")[1])
 
+    def test_ficha_rola_em_tela_baixa(self):
+        css = Path(__file__).with_name("estilo.css").read_text(encoding="utf-8")
+        ficha = css.split(".ficha { position: relative;")[1].split("}")[0]
+        self.assertIn("overflow-y: auto", ficha)
+
 
 if __name__ == "__main__":
     unittest.main()
