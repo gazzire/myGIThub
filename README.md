@@ -25,6 +25,8 @@ Favorites stay on each person's device, separated by username. Nothing is sent t
 
 If the name has no public repositories, the page says which name was used and stays on the entry screen.
 
+With no connection, or when GitHub asks for a pause, the notice shows in the chosen language.
+
 ## Files
 
 - `index.html`: the page.

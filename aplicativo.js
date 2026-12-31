@@ -223,9 +223,11 @@ function desenharBiblioteca(busca) {
 async function buscarLivros(usuario) {
   const todos = [];
   for (let pagina = 1; pagina <= 10; pagina++) {
-    const resposta = await fetch("https://api.github.com/users/" + encodeURIComponent(usuario) + "/repos?per_page=100&page=" + pagina + "&sort=updated");
+    let resposta;
+    try { resposta = await fetch("https://api.github.com/users/" + encodeURIComponent(usuario) + "/repos?per_page=100&page=" + pagina + "&sort=updated"); }
+    catch { throw new Error(t("erro")); }
     if (resposta.status === 404) throw new Error(t("erro404"));
-    if (resposta.status === 403) throw new Error(t("erro403"));
+    if (resposta.status === 403 || resposta.status === 429) throw new Error(t("erro403"));
     if (!resposta.ok) throw new Error(t("erro"));
     const lote = await resposta.json();
     todos.push(...lote);
@@ -234,9 +236,16 @@ async function buscarLivros(usuario) {
   return todos;
 }
 
+let pedidoAtual = 0;
+
 async function entrar(usuario) {
+  const pedido = ++pedidoAtual;
   avisoEntrada.textContent = t("abrindo");
-  const achados = await buscarLivros(usuario);
+  let achados;
+  try { achados = await buscarLivros(usuario); }
+  catch (erro) { if (pedido !== pedidoAtual) return; throw erro; }
+  // Só o último nome pedido vale: a resposta atrasada de outro é ignorada.
+  if (pedido !== pedidoAtual) return;
   if (!achados.length) {
     localStorage.removeItem("mygithub-ultimo-usuario");
     throw new Error(t("vazio", { usuario }));

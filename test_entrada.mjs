@@ -27,7 +27,7 @@ async function abrir(salvo, repos = [{ name: "a", full_name: "x/a", owner: { log
     removeItem: (k) => guardado.delete(k),
   };
   const pedidos = [];
-  const fetch = async (url) => { pedidos.push(url); return { ok: true, status: 200, json: async () => repos }; };
+  const fetch = async (url) => { pedidos.push(url); if (repos === null) throw new TypeError("Failed to fetch"); return { ok: true, status: 200, json: async () => repos }; };
   vm.runInNewContext(codigo, { document, localStorage, fetch });
   await new Promise((r) => setImmediate(r));
   return { elementos, guardado, pedidos };
@@ -57,4 +57,9 @@ test("usuario sem repositorio publico fica na entrada, com aviso, e nao e salvo"
   assert.notEqual(elementos["tela-entrada"]?.hidden, true);
   assert.match(elementos["aviso-entrada"].textContent, /vazio has no public repositories/);
   assert.equal(guardado.has("mygithub-ultimo-usuario"), false);
+});
+
+test("sem internet mostra aviso no idioma da pagina", async () => {
+  const { elementos } = await abrir("alguem", null);
+  assert.match(elementos["aviso-entrada"].textContent, /Could not read the library/);
 });
