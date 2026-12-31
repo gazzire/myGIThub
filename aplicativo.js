@@ -14,6 +14,7 @@ const textos = {
     abrirGitHub: "Open on GitHub",
     rodape: "myGIThub, your GitHub library. Favorites saved on this device only.",
     abrindo: "Opening your library...",
+    vazio: "The user {usuario} has no public repositories. Check the name and try again.",
     erro404: "User not found on GitHub. Check the name and try again.",
     erro403: "GitHub asked for a pause in public requests. Wait a few minutes and try again.",
     erro: "Could not read the library right now. Try again shortly.",
@@ -52,6 +53,7 @@ const textos = {
     abrirGitHub: "Abrir no GitHub",
     rodape: "myGIThub, sua biblioteca do GitHub. Favoritos salvos só neste aparelho.",
     abrindo: "Abrindo sua biblioteca...",
+    vazio: "O usuário {usuario} não tem repositórios públicos. Confira o nome e tente de novo.",
     erro404: "Usuário não achado no GitHub. Confira o nome e tente de novo.",
     erro403: "O GitHub pediu uma pausa nas consultas públicas. Espere alguns minutos e tente de novo.",
     erro: "Não consegui ler a biblioteca agora. Tente de novo em instantes.",
@@ -234,7 +236,12 @@ async function buscarLivros(usuario) {
 
 async function entrar(usuario) {
   avisoEntrada.textContent = t("abrindo");
-  livros = await buscarLivros(usuario);
+  const achados = await buscarLivros(usuario);
+  if (!achados.length) {
+    localStorage.removeItem("mygithub-ultimo-usuario");
+    throw new Error(t("vazio", { usuario }));
+  }
+  livros = achados;
   usuarioAtual = usuario;
   localStorage.setItem("mygithub-ultimo-usuario", usuario);
   telaEntrada.hidden = true;

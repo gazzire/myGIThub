@@ -23,6 +23,8 @@ Next time on the same device the library opens by itself. To change, tap Switch 
 
 Favorites stay on each person's device, separated by username. Nothing is sent to a server of ours: the reading is done directly from the public side of GitHub.
 
+If the name has no public repositories, the page says which name was used and stays on the entry screen.
+
 ## Files
 
 - `index.html`: the page.
