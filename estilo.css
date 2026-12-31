@@ -49,5 +49,6 @@ button, .botao-destaque { cursor: pointer; border: 0; border-radius: 8px; paddin
   .ficha { grid-template-columns: 1fr; }
   .ficha-capa { min-height: 190px; }
   .livro { flex-basis: 138px; }
-  .capa { height: 204px; }
+  .capa { height: 204px; padding: 16px 10px; }
+  .capa .titulo { font-size: 16px; }
 }

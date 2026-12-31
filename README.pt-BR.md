@@ -31,6 +31,8 @@ No celular, a busca fica numa linha própria, na largura da tela.
 
 A ficha do livro rola quando não cabe na tela.
 
+No celular, o nome na capa é menor para não quebrar no meio.
+
 ## Arquivos
 
 - `index.html`: a página.

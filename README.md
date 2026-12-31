@@ -31,6 +31,8 @@ On phones, the search box has its own full-width row.
 
 The book details scroll when they do not fit on screen.
 
+On phones, the name on the cover is smaller so it does not break mid-word.
+
 ## Files
 
 - `index.html`: the page.
