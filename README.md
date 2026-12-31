@@ -45,3 +45,7 @@ On phones, the name on the cover is smaller so it does not break mid-word.
 node --test test_entrada.mjs test_idioma.mjs
 python -m unittest test_estilo
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
