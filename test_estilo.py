@@ -26,6 +26,10 @@ class TestEstilo(unittest.TestCase):
         ficha = css.split(".ficha { position: relative;")[1].split("}")[0]
         self.assertIn("overflow-y: auto", ficha)
 
+    def test_nome_menor_na_capa_no_celular(self):
+        css = Path(__file__).with_name("estilo.css").read_text(encoding="utf-8")
+        self.assertIn(".capa .titulo { font-size: 16px; }", css.split("@media")[1])
+
 
 if __name__ == "__main__":
     unittest.main()
