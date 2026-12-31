@@ -4,7 +4,11 @@
 
 Your GitHub library, shown as books.
 
-Open it: https://gazzire.github.io/myGIThub/
+<p align="center">
+  <a href="https://gazzire.github.io/myGIThub/">
+    <img src="https://img.shields.io/badge/OPEN_MY_LIBRARY-e50914?style=for-the-badge" alt="Open my library" height="70">
+  </a>
+</p>
 
 Each person enters their own GitHub username, with no password and no key, and sees their public repositories as books on a dark shelf, with a featured book, rows and colored covers. You can search, save favorites on your own device and open each book on GitHub.
 

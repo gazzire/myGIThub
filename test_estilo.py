@@ -11,6 +11,12 @@ class TestEstilo(unittest.TestCase):
         pagina = Path(__file__).with_name("index.html").read_text(encoding="utf-8")
         self.assertIn("botao-grande", pagina)
 
+    def test_leiame_tem_botao_centralizado(self):
+        for nome in ("README.md", "README.pt-BR.md"):
+            texto = Path(__file__).with_name(nome).read_text(encoding="utf-8")
+            self.assertIn('<p align="center">', texto)
+            self.assertIn('<a href="https://gazzire.github.io/myGIThub/">', texto)
+
 
 if __name__ == "__main__":
     unittest.main()

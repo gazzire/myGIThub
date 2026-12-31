@@ -4,7 +4,11 @@
 
 Sua biblioteca do GitHub em visual de livros.
 
-Abra: https://gazzire.github.io/myGIThub/
+<p align="center">
+  <a href="https://gazzire.github.io/myGIThub/">
+    <img src="https://img.shields.io/badge/ABRIR_MINHA_BIBLIOTECA-e50914?style=for-the-badge" alt="Abrir minha biblioteca" height="70">
+  </a>
+</p>
 
 Cada pessoa entra com o nome de usuário do GitHub dela, sem senha e sem chave, e vê os repositórios públicos dela como livros numa estante escura, com destaque, fileiras e capas coloridas. Dá para buscar, salvar favoritos no próprio aparelho e abrir cada livro no GitHub.
 
