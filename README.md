@@ -27,6 +27,8 @@ If the name has no public repositories, the page says which name was used and st
 
 With no connection, or when GitHub asks for a pause, the notice shows in the chosen language.
 
+On phones, the search box has its own full-width row.
+
 ## Files
 
 - `index.html`: the page.

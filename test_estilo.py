@@ -17,6 +17,10 @@ class TestEstilo(unittest.TestCase):
             self.assertIn('<p align="center">', texto)
             self.assertIn('<a href="https://gazzire.github.io/myGIThub/">', texto)
 
+    def test_busca_ocupa_uma_linha_no_celular(self):
+        css = Path(__file__).with_name("estilo.css").read_text(encoding="utf-8")
+        self.assertIn(".busca { order: 3; flex-basis: 100%;", css.split("@media")[1])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -27,6 +27,8 @@ Se o nome não tiver repositório público, a página avisa qual nome foi usado 
 
 Sem internet, ou quando o GitHub pede pausa, o aviso aparece no idioma escolhido.
 
+No celular, a busca fica numa linha própria, na largura da tela.
+
 ## Arquivos
 
 - `index.html`: a página.
