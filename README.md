@@ -6,7 +6,7 @@ Your GitHub library, shown as books.
 
 <p align="center">
   <a href="https://gazzire.github.io/myGIThub/">
-    <img src="https://img.shields.io/badge/OPEN_MY_LIBRARY-e50914?style=for-the-badge" alt="Open my library" height="70">
+    <img src="https://img.shields.io/badge/OPEN_MY_LIBRARY-e50914?style=for-the-badge" alt="Open my library" width="460">
   </a>
 </p>
 
