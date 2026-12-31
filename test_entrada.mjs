@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const codigo = readFileSync(new URL("./aplicativo.js", import.meta.url), "utf8");
 
-async function abrir(salvo) {
+async function abrir(salvo, repos = [{ name: "a", full_name: "x/a", owner: { login: "x" }, stargazers_count: 0 }]) {
   const elementos = {};
   const criar = () => ({
     hidden: false, value: "", textContent: "", innerHTML: "", ouvintes: {},
@@ -27,7 +27,7 @@ async function abrir(salvo) {
     removeItem: (k) => guardado.delete(k),
   };
   const pedidos = [];
-  const fetch = async (url) => { pedidos.push(url); return { ok: true, status: 200, json: async () => [] }; };
+  const fetch = async (url) => { pedidos.push(url); return { ok: true, status: 200, json: async () => repos }; };
   vm.runInNewContext(codigo, { document, localStorage, fetch });
   await new Promise((r) => setImmediate(r));
   return { elementos, guardado, pedidos };
@@ -50,4 +50,11 @@ test("trocar de usuario esquece o salvo", async () => {
   elementos["botao-sair"].ouvintes.click();
   assert.equal(guardado.has("mygithub-ultimo-usuario"), false);
   assert.equal(elementos["campo-usuario"].value, "");
+});
+
+test("usuario sem repositorio publico fica na entrada, com aviso, e nao e salvo", async () => {
+  const { elementos, guardado } = await abrir("vazio", []);
+  assert.notEqual(elementos["tela-entrada"]?.hidden, true);
+  assert.match(elementos["aviso-entrada"].textContent, /vazio has no public repositories/);
+  assert.equal(guardado.has("mygithub-ultimo-usuario"), false);
 });

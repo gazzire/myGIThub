@@ -23,6 +23,8 @@ Nas próximas vezes, neste aparelho, a biblioteca abre sozinha. Para mudar, toqu
 
 Os favoritos ficam salvos no aparelho de cada pessoa, separados por nome de usuário. Nada é enviado para servidor nosso: a leitura é feita direto na parte pública do GitHub.
 
+Se o nome não tiver repositório público, a página avisa qual nome foi usado e continua na entrada.
+
 ## Arquivos
 
 - `index.html`: a página.
