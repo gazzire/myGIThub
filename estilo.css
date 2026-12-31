@@ -41,6 +41,10 @@ button, .botao-destaque { cursor: pointer; border: 0; border-radius: 8px; paddin
 .ficha-acoes { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
 .rodape { padding: 30px 4vw; color: #8d8d99; text-align: center; }
 @media (max-width: 640px) {
+  .topo { flex-wrap: wrap; gap: 8px; }
+  .busca { order: 3; flex-basis: 100%; max-width: none; }
+  .topo .botao-claro { padding: 10px 12px; font-size: 14px; }
+  .marca { font-size: 24px; }
   .linha-entrada { flex-direction: column; }
   .ficha { grid-template-columns: 1fr; }
   .ficha-capa { min-height: 190px; }
