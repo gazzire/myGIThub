@@ -6,7 +6,7 @@ Sua biblioteca do GitHub em visual de livros.
 
 <p align="center">
   <a href="https://gazzire.github.io/myGIThub/">
-    <img src="https://img.shields.io/badge/ABRIR_MINHA_BIBLIOTECA-e50914?style=for-the-badge" alt="Abrir minha biblioteca" height="70">
+    <img src="https://img.shields.io/badge/ABRIR_MINHA_BIBLIOTECA-e50914?style=for-the-badge" alt="Abrir minha biblioteca" width="460">
   </a>
 </p>
 
