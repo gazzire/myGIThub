@@ -45,3 +45,7 @@ No celular, o nome na capa é menor para não quebrar no meio.
 node --test test_entrada.mjs test_idioma.mjs
 python -m unittest test_estilo
 ```
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
