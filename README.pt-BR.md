@@ -25,6 +25,8 @@ Os favoritos ficam salvos no aparelho de cada pessoa, separados por nome de usu�
 
 Se o nome não tiver repositório público, a página avisa qual nome foi usado e continua na entrada.
 
+Sem internet, ou quando o GitHub pede pausa, o aviso aparece no idioma escolhido.
+
 ## Arquivos
 
 - `index.html`: a página.
