@@ -1,0 +1,830 @@
+{
+  "gerado_em": "2026-12-31T21:14:03-03:00",
+  "fonte": "Biblioteca Virtual do GitHub, ficha lida na fonte",
+  "projetos": [
+    {
+      "nome": "Alexandria-Biblioteca",
+      "categoria": "IA e agentes",
+      "temas": [
+        "Alexandria-Biblioteca",
+        "Catalog",
+        "skills",
+        "agents",
+        "servers",
+        "with",
+        "risk",
+        "found",
+        "each",
+        "Used",
+        "FUSION"
+      ],
+      "ferramentas": [
+        "Python",
+        "JavaScript"
+      ],
+      "para_que_serve": "<p align=\"center\"<img src=\"imagens/capa.gif\" alt=\"Alexandria, the great library of GitHub\" width=\"960\"</p License: MIThttps://img.shields.io/badge/license-MIT-greenLICENSE Testshttps://github.com/gazzire/Alexandria-Biblioteca/actions/workflows/testar.yml/badge.svgtestes/README.md Progresshttps://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/gazzire/Alexandria-Biblioteca/main/.github/badges/progresso.json&query=$.message&label=Atalaia%20examinou.github/badges/progresso.json · Legal noticeAVISO.en.md <a href=\"README.pt-BR.md\"<img src=\"https://img.shields.io/badge/Ler%20",
+      "onde_fica": "https://github.com/gazzire/Alexandria-Biblioteca",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "MCPro",
+      "categoria": "IA e agentes",
+      "temas": [
+        "MCPro",
+        "Create",
+        "your",
+        "just",
+        "talking",
+        "coding",
+        "Connects",
+        "folders",
+        "databases",
+        "APIs",
+        "websites",
+        "always"
+      ],
+      "ferramentas": [
+        "PowerShell",
+        "Python",
+        "HTML",
+        "JavaScript",
+        "Batchfile"
+      ],
+      "para_que_serve": "<div align=\"center\" MCPro: you describe what you need, it builds the MCP serverdocs/capa-en.gif",
+      "onde_fica": "https://github.com/gazzire/MCPro",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "HUBPro",
+      "categoria": "IA e agentes",
+      "temas": [
+        "HUBPro",
+        "HUBPro",
+        "tool",
+        "that",
+        "gives",
+        "Claude",
+        "powers",
+        "Free",
+        "read",
+        "only"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "HUBPro: a tool that gives Claude new powers. Free, read only.",
+      "onde_fica": "https://github.com/gazzire/HUBPro",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "multiBRIDGE-sala",
+      "categoria": "IA e agentes",
+      "temas": [
+        "multiBRIDGE-sala",
+        "Sala",
+        "conversa",
+        "issues"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Sala de conversa com IAs em issues",
+      "onde_fica": "https://github.com/gazzire/multiBRIDGE-sala",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "myGIThub",
+      "categoria": "Biblioteca e organizacao",
+      "temas": [
+        "myGIThub",
+        "Minha",
+        "Biblioteca",
+        "Github"
+      ],
+      "ferramentas": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Python"
+      ],
+      "para_que_serve": "Minha Biblioteca Github ",
+      "onde_fica": "https://github.com/gazzire/myGIThub",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "AUTOLMPro",
+      "categoria": "Negocio e vendas",
+      "temas": [
+        "AUTOLMPro",
+        "AUTOLMPro",
+        "Automa",
+        "oficial",
+        "loja",
+        "GAZIRE",
+        "Mercado",
+        "Livre",
+        "Publica",
+        "ncios",
+        "individuais",
+        "imagens"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "AUTOLMPro — Automação oficial da loja GAZIRE via API do Mercado Livre. Publica anúncios individuais com imagens, descrição completa e margem líquida protegida (sem cupons). Repositório privado; credenciais gerenciadas exclusivamente via variáveis de ambiente.",
+      "onde_fica": "https://github.com/gazzire/AUTOLMPro",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "on-off-claude",
+      "categoria": "IA e agentes",
+      "temas": [
+        "on-off-claude",
+        "Find",
+        "unused",
+        "servers",
+        "plugins",
+        "skills",
+        "Claude",
+        "Code"
+      ],
+      "ferramentas": [
+        "JavaScript"
+      ],
+      "para_que_serve": "Find unused MCP servers, plugins and skills in Claude Code",
+      "onde_fica": "https://github.com/gazzire/on-off-claude",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "ANDR-GAZIRE",
+      "categoria": "Negocio e vendas",
+      "temas": [
+        "ANDR-GAZIRE"
+      ],
+      "ferramentas": [],
+      "para_que_serve": "PDV SYS",
+      "onde_fica": "https://github.com/gazzire/ANDR-GAZIRE",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "SAVEgitHUB",
+      "categoria": "Biblioteca e organizacao",
+      "temas": [
+        "SAVEgitHUB",
+        "Arruma",
+        "casa",
+        "GitHub",
+        "confere",
+        "todos",
+        "projetos",
+        "manda",
+        "relat"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Arruma casa do meu GitHub: confere todos os projetos e manda o relatório diário",
+      "onde_fica": "https://github.com/gazzire/SAVEgitHUB",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "Centuriao",
+      "categoria": "IA e agentes",
+      "temas": [
+        "Centuriao",
+        "ESP32-C3",
+        "device",
+        "that",
+        "senses",
+        "movement",
+        "room",
+        "through",
+        "Wi-Fi",
+        "signal",
+        "warns"
+      ],
+      "ferramentas": [],
+      "para_que_serve": "- Presence warning: when the Wi-Fi signal fluctuates, the screen turns red. - Estimates distance and whether there are 1, 2, or 3 or more people. It is a guess, not a count. - Sends the status to your web page when it changes and every 10 seconds.",
+      "onde_fica": "https://github.com/gazzire/Centuriao",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "myGUIDE",
+      "categoria": "IA e agentes",
+      "temas": [
+        "myGUIDE"
+      ],
+      "ferramentas": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "para_que_serve": "",
+      "onde_fica": "https://github.com/gazzire/myGUIDE",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "MAPro",
+      "categoria": "IA e agentes",
+      "temas": [
+        "MAPro",
+        "Find",
+        "businesses",
+        "Google",
+        "Maps",
+        "state",
+        "city",
+        "neighborhood",
+        "niche",
+        "with",
+        "built-in"
+      ],
+      "ferramentas": [
+        "Python",
+        "Batchfile",
+        "HTML",
+        "Dockerfile",
+        "Shell"
+      ],
+      "para_que_serve": "Find businesses on Google Maps by state, city, neighborhood and niche, with a built-in CRM.",
+      "onde_fica": "https://github.com/gazzire/MAPro",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "ONEclickSERV",
+      "categoria": "Negocio e vendas",
+      "temas": [
+        "ONEclickSERV",
+        "SERVIDOR",
+        "CLIQUE",
+        "Site",
+        "pronto",
+        "WhatsApp",
+        "resposta",
+        "autom",
+        "tica",
+        "email",
+        "nome",
+        "empresa"
+      ],
+      "ferramentas": [
+        "HTML"
+      ],
+      "para_que_serve": "SERVIDOR DE UM CLIQUE: Site pronto, WhatsApp com resposta automática e seu email @nome da empresa",
+      "onde_fica": "https://github.com/gazzire/ONEclickSERV",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "Help--IA",
+      "categoria": "IA e agentes",
+      "temas": [
+        "Help--IA",
+        "Testes",
+        "ideias",
+        "prova",
+        "ligado",
+        "desligado",
+        "versao",
+        "antiga",
+        "enxugar"
+      ],
+      "ferramentas": [
+        "JavaScript"
+      ],
+      "para_que_serve": "Testes e ideias: prova de MCP ligado e desligado e a versao antiga do enxugar.",
+      "onde_fica": "https://github.com/gazzire/Help--IA",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "radar-de-avisos",
+      "categoria": "Seguranca e auditoria",
+      "temas": [
+        "radar-de-avisos",
+        "Acha",
+        "avisos",
+        "seguranca",
+        "versao",
+        "corrigida",
+        "quando",
+        "prova",
+        "publica",
+        "correcao"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Acha avisos de seguranca sem versao corrigida quando ha prova publica da correcao.",
+      "onde_fica": "https://github.com/gazzire/radar-de-avisos",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "REVIbrasil",
+      "categoria": "Editorial e documentos",
+      "temas": [
+        "REVIbrasil",
+        "Revisor",
+        "livros",
+        "portugu",
+        "Brasil",
+        "para",
+        "Windows",
+        "funciona",
+        "internet",
+        "Word",
+        "InDesign",
+        "explica"
+      ],
+      "ferramentas": [
+        "Python",
+        "HTML",
+        "Inno Setup"
+      ],
+      "para_que_serve": "REVIbrasil — revisão de texto em português brasileiro, com provadocs/capa.webp",
+      "onde_fica": "https://github.com/gazzire/REVIbrasil",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "Conexao-viva",
+      "categoria": "IA e agentes",
+      "temas": [
+        "Conexao-viva",
+        "Live",
+        "Connection",
+        "connects",
+        "apps",
+        "runs",
+        "answer",
+        "through",
+        "Anti",
+        "Surto",
+        "Auditoria",
+        "Sentinela"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Conexão Vivacapa-conexao.gif <a href=\"README.pt-BR.md\"<img src=\"https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge\" alt=\"Ler em Português\"</a",
+      "onde_fica": "https://github.com/gazzire/Conexao-viva",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "EXP32Pro",
+      "categoria": "IA e agentes",
+      "temas": [
+        "EXP32Pro",
+        "Free",
+        "ESP32",
+        "expert",
+        "skill",
+        "coding",
+        "agents",
+        "chips",
+        "flash",
+        "backup",
+        "reverse",
+        "engineering"
+      ],
+      "ferramentas": [
+        "C",
+        "Python",
+        "C++"
+      ],
+      "para_que_serve": "- Working rules: back up before flashing, prove before saying it works. - Data for the nine chips. - Flash backup, partition table reader and reverse engineering guide. - Check for passwords written in the code. - Button finder sketch and board profiles.",
+      "onde_fica": "https://github.com/gazzire/EXP32Pro",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "gazmap",
+      "categoria": "IA e agentes",
+      "temas": [
+        "gazmap",
+        "GAZMAP",
+        "free",
+        "open",
+        "offline",
+        "trail",
+        "POWERED",
+        "GAZIRE",
+        "gazire",
+        "gazmap"
+      ],
+      "ferramentas": [
+        "Dart",
+        "Kotlin",
+        "Python",
+        "Shell"
+      ],
+      "para_que_serve": "GAZMAP: free, open and offline trail app. POWERED BY GAZIRE · gazire.com.br/gazmap",
+      "onde_fica": "https://github.com/gazzire/gazmap",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "SYSPro",
+      "categoria": "Computador e reparo",
+      "temas": [
+        "SYSPro",
+        "Free",
+        "disk",
+        "space",
+        "repair",
+        "Windows",
+        "with",
+        "PowerShell",
+        "script",
+        "simple",
+        "window"
+      ],
+      "ferramentas": [
+        "PowerShell",
+        "Batchfile"
+      ],
+      "para_que_serve": "Free disk space and repair Windows with one PowerShell script and a simple window.",
+      "onde_fica": "https://github.com/gazzire/SYSPro",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "NASPro",
+      "categoria": "Aparelhos e casa",
+      "temas": [
+        "NASPro",
+        "Personal",
+        "home",
+        "media",
+        "center",
+        "Android",
+        "phone"
+      ],
+      "ferramentas": [
+        "JavaScript",
+        "Shell",
+        "HTML"
+      ],
+      "para_que_serve": "- Turns an old Android phone into a home server for films and music, opened from any device at one address. - Uses your Google Drive as the library; the phone keeps what you pick and plays it without internet. - A Telegram bot sends the player links and the phone status, and controls the music commands in Portuguese.",
+      "onde_fica": "https://github.com/gazzire/NASPro",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "De-Javu",
+      "categoria": "IA e agentes",
+      "temas": [
+        "De-Javu",
+        "note",
+        "where",
+        "stopped",
+        "handed",
+        "your",
+        "next",
+        "Claude",
+        "Code",
+        "conversation"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "The last five requests, the last answer and the files changed by the editing tools. Keys and passwords it recognizes are hidden. Files changed by terminal commands are not listed among them, but in a git project the note also has the branch, the last commits and what is not committed. The next conversation in the same folder receives the note for 14 days, marked as a record and not as an order. A resumed conversation does not receive it.",
+      "onde_fica": "https://github.com/gazzire/De-Javu",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "Anti-surto",
+      "categoria": "IA e agentes",
+      "temas": [
+        "Anti-surto",
+        "Guardrail",
+        "against",
+        "hallucination",
+        "Checks",
+        "scope",
+        "idea",
+        "process",
+        "before",
+        "answer",
+        "goes",
+        "Pure"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Anti Surtocapa-antisurto.gif <a href=\"README.pt-BR.md\"<img src=\"https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge\" alt=\"Ler em Português\"</a",
+      "onde_fica": "https://github.com/gazzire/Anti-surto",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "DUOPro",
+      "categoria": "Aparelhos e casa",
+      "temas": [
+        "DUOPro",
+        "DUOPro",
+        "what",
+        "program",
+        "folder",
+        "website",
+        "made",
+        "plain",
+        "English",
+        "Portuguese"
+      ],
+      "ferramentas": [
+        "Python",
+        "Java"
+      ],
+      "para_que_serve": "Original code, inspired by the first step of well-known tools. It does not include or replace them. | Idea from | In DUOPro | |---|---| | Detect It Easy | compiler, installer and packer clues | | strings | ASCII and UTF-16 text, web addresses | | PE-bear, rabin2 | headers, sections, imports, exports | | binwalk | entropy and files embedded in programs | | capa | capabilities deduced from imported functions | | Apktool, JADX | APK contents and permissions | | ILSpy | .NET detection | | Browser DevTools | scripts, forms and endpoints of a site |",
+      "onde_fica": "https://github.com/gazzire/DUOPro",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "SAVEgitHUB-modelo",
+      "categoria": "IA e agentes",
+      "temas": [
+        "SAVEgitHUB-modelo",
+        "daily",
+        "tidy-up",
+        "your",
+        "GitHub",
+        "repositories",
+        "with",
+        "report",
+        "email"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "- broken workflows - public repositories without a license, and repositories without a description - inactive or almost empty projects, open issues and pull requests - your achievements: what you did today and what is left for the next tier - an inventory of each project: language, workflows, release, website and discussions It only reads. It never deletes, merges or changes visibility. The only thing it writes is its own report.",
+      "onde_fica": "https://github.com/gazzire/SAVEgitHUB-modelo",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "f-notas",
+      "categoria": "Negocio e vendas",
+      "temas": [
+        "f-notas",
+        "Controle",
+        "compras",
+        "estoque",
+        "restaurante",
+        "partir",
+        "notas",
+        "leitura"
+      ],
+      "ferramentas": [
+        "TypeScript",
+        "PLpgSQL",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Swift",
+        "Java"
+      ],
+      "para_que_serve": "- Photograph a receipt and AI separates store, date, total and items. - Stock, counting and a shopping list with suggested quantities. - Invite your team and choose what each person may do. - Step-by-step guide and achievements.",
+      "onde_fica": "https://github.com/gazzire/f-notas",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "Foco-TDAH",
+      "categoria": "Outros",
+      "temas": [
+        "Foco-TDAH",
+        "Transtorno",
+        "ficit",
+        "Aten",
+        "Hiperatividade"
+      ],
+      "ferramentas": [
+        "TypeScript"
+      ],
+      "para_que_serve": "Transtorno do Déficit de Atenção com Hiperatividade",
+      "onde_fica": "https://github.com/gazzire/Foco-TDAH",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "DEVPro",
+      "categoria": "Computador e reparo",
+      "temas": [
+        "DEVPro",
+        "Code",
+        "review",
+        "that",
+        "runs",
+        "your",
+        "computer",
+        "exposed",
+        "keys",
+        "injection"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Code review that runs on your computer: exposed keys, SQL injection, XSS",
+      "onde_fica": "https://github.com/gazzire/DEVPro",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "edPUB",
+      "categoria": "Editorial e documentos",
+      "temas": [
+        "edPUB",
+        "Plataforma",
+        "produ",
+        "editorial",
+        "automatizada",
+        "ficha",
+        "presets",
+        "gerador",
+        "IDML",
+        "plugin",
+        "Adobe",
+        "InDesign"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Plataforma de produção editorial automatizada: ficha, presets, gerador IDML e plugin Adobe InDesign",
+      "onde_fica": "https://github.com/gazzire/edPUB",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "Atalaia",
+      "categoria": "IA e agentes",
+      "temas": [
+        "Atalaia",
+        "Warns",
+        "before",
+        "danger",
+        "gets",
+        "scans",
+        "servers",
+        "skills",
+        "agents",
+        "before",
+        "install",
+        "your"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "<p align=\"center\"<img src=\"imagens/capa.gif\" alt=\"Atalaia: estrelas não são sinal de segurança\" width=\"960\"</p <a href=\"README.pt-BR.md\"<img src=\"https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge\" alt=\"Ler em Português\"</a",
+      "onde_fica": "https://github.com/gazzire/Atalaia",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "Fusion",
+      "categoria": "IA e agentes",
+      "temas": [
+        "Fusion",
+        "Tell",
+        "your",
+        "idea",
+        "conversation",
+        "finished",
+        "tested",
+        "Free",
+        "open",
+        "source"
+      ],
+      "ferramentas": [
+        "Python",
+        "JavaScript",
+        "HTML"
+      ],
+      "para_que_serve": "Gift FUSIONhttps://raw.githubusercontent.com/gazzire/fusion/main/capa-fusion.gif <a href=\"README.pt-BR.md\"<img src=\"https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge\" alt=\"Ler em Português\"</a",
+      "onde_fica": "https://github.com/gazzire/Fusion",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "Auditoria-sentinela",
+      "categoria": "IA e agentes",
+      "temas": [
+        "Auditoria-sentinela",
+        "Independent",
+        "auditor",
+        "that",
+        "checks",
+        "agent",
+        "answer",
+        "before",
+        "reaches",
+        "unproven",
+        "number",
+        "date"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Auditoria Sentinelacapa-sentinela.gif <a href=\"README.pt-BR.md\"<img src=\"https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge\" alt=\"Ler em Português\"</a",
+      "onde_fica": "https://github.com/gazzire/Auditoria-sentinela",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "F-NOTAS-",
+      "categoria": "Negocio e vendas",
+      "temas": [
+        "F-NOTAS-",
+        "Suas",
+        "Notas",
+        "Fiscals"
+      ],
+      "ferramentas": [
+        "TypeScript"
+      ],
+      "para_que_serve": "Suas Notas Fiscals",
+      "onde_fica": "https://github.com/gazzire/F-NOTAS-",
+      "estado_real": "privado, conteudo nao lido"
+    },
+    {
+      "nome": "LimpaDoc",
+      "categoria": "Editorial e documentos",
+      "temas": [
+        "LimpaDoc",
+        "Remove",
+        "hidden",
+        "traces",
+        "from",
+        "Word",
+        "before",
+        "sending",
+        "always",
+        "copy"
+      ],
+      "ferramentas": [
+        "Python"
+      ],
+      "para_que_serve": "Remove hidden traces from Word and PDF before sending, always in a copy.",
+      "onde_fica": "https://github.com/gazzire/LimpaDoc",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "arqORdie",
+      "categoria": "Arquivo e transferencia",
+      "temas": [
+        "arqORdie",
+        "arquivo",
+        "grande",
+        "direto",
+        "aparelho",
+        "para",
+        "aparelho",
+        "nuvem",
+        "meio"
+      ],
+      "ferramentas": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "para_que_serve": "Arq OR die: arquivo grande, direto de aparelho para aparelho, sem nuvem no meio.",
+      "onde_fica": "https://github.com/gazzire/arqORdie",
+      "estado_real": "texto completo"
+    },
+    {
+      "nome": "multiBRIDGE",
+      "categoria": "IA e agentes",
+      "temas": [
+        "multiBRIDGE",
+        "multiBRIDG",
+        "rias",
+        "ponte",
+        "manda",
+        "Eles",
+        "conversam",
+        "copiar",
+        "colar",
+        "entre",
+        "Cada",
+        "nome"
+      ],
+      "ferramentas": [
+        "HTML",
+        "Python",
+        "Batchfile"
+      ],
+      "para_que_serve": "🧠 multiBRIDG: Várias IAs. Uma ponte só.Você manda. Eles conversam. Sem copiar e colar entre IAs. Cada IA com nome e papel.Sua ordem vence. Sua parada para todos.",
+      "onde_fica": "https://github.com/gazzire/multiBRIDGE",
+      "estado_real": "texto curto"
+    },
+    {
+      "nome": "GHOSTdroidSHELL",
+      "categoria": "IA e agentes",
+      "temas": [
+        "GHOSTdroidSHELL",
+        "Android",
+        "that",
+        "operates",
+        "your",
+        "phone",
+        "through",
+        "Accessibility",
+        "step",
+        "step",
+        "with",
+        "your"
+      ],
+      "ferramentas": [
+        "Java",
+        "PowerShell"
+      ],
+      "para_que_serve": "Android app that operates your phone through Accessibility, step by step, with your approval. Works with Claude or Gemini, using your own API key.",
+      "onde_fica": "https://github.com/gazzire/GHOSTdroidSHELL",
+      "estado_real": "texto completo"
+    }
+  ]
+}
