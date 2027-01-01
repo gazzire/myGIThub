@@ -1,3 +1,5 @@
+![myGIThub](capa-mygithub-animado.gif)
+
 # myGIThub
 
 [![Ler em Português](https://img.shields.io/badge/Ler_em-Portugu%C3%AAs-2ea44f)](README.pt-BR.md)
