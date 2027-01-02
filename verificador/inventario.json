@@ -1,0 +1,279 @@
+{
+  "verificado_em": "2026-12-31T21:09:46",
+  "total": 27,
+  "texto_completo": 17,
+  "texto_curto": 10,
+  "sem_texto": 0,
+  "livros": [
+    {
+      "nome": "multiBRIDGE",
+      "publico": true,
+      "linguagem": "HTML",
+      "descricao": "🧠 multiBRIDG: Várias IAs. Uma ponte só.Você manda. Eles conversam. Sem copiar e colar entre IAs. Cada IA com nome e papel.Sua ordem vence. Sua parada para todos.",
+      "endereco": "https://github.com/gazzire/multiBRIDGE",
+      "atualizado_em": "2026-12-31T21:36:45Z",
+      "texto_apresentacao_bytes": 1120,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "myGUIDE",
+      "publico": true,
+      "linguagem": "JavaScript",
+      "descricao": null,
+      "endereco": "https://github.com/gazzire/myGUIDE",
+      "atualizado_em": "2026-12-31T11:42:25Z",
+      "texto_apresentacao_bytes": 920,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "arqORdie",
+      "publico": true,
+      "linguagem": "JavaScript",
+      "descricao": "Arq OR die: arquivo grande, direto de aparelho para aparelho, sem nuvem no meio.",
+      "endereco": "https://github.com/gazzire/arqORdie",
+      "atualizado_em": "2026-12-31T10:35:47Z",
+      "texto_apresentacao_bytes": 7206,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "LimpaDoc",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Remove hidden traces from Word and PDF before sending, always in a copy.",
+      "endereco": "https://github.com/gazzire/LimpaDoc",
+      "atualizado_em": "2026-12-31T07:40:55Z",
+      "texto_apresentacao_bytes": 798,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "f-notas",
+      "publico": true,
+      "linguagem": "TypeScript",
+      "descricao": "Controle de compras e estoque de restaurante a partir das notas, com leitura por IA.",
+      "endereco": "https://github.com/gazzire/f-notas",
+      "atualizado_em": "2026-12-31T04:36:28Z",
+      "texto_apresentacao_bytes": 2329,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "De-Javu",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "A note of where you stopped, handed to your next Claude Code conversation",
+      "endereco": "https://github.com/gazzire/De-Javu",
+      "atualizado_em": "2026-12-31T02:27:05Z",
+      "texto_apresentacao_bytes": 1443,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "myGIThub",
+      "publico": true,
+      "linguagem": "JavaScript",
+      "descricao": "Minha Biblioteca Github ",
+      "endereco": "https://github.com/gazzire/myGIThub",
+      "atualizado_em": "2026-12-31T00:18:35Z",
+      "texto_apresentacao_bytes": 1802,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "Fusion",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Tell your idea in a conversation and get the finished app, tested. Free and open source.",
+      "endereco": "https://github.com/gazzire/Fusion",
+      "atualizado_em": "2026-12-30T18:35:33Z",
+      "texto_apresentacao_bytes": 7023,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "Alexandria-Biblioteca",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Catalog of skills, agents and MCP servers, with the risk found in each one. Used by FUSION.",
+      "endereco": "https://github.com/gazzire/Alexandria-Biblioteca",
+      "atualizado_em": "2026-12-30T18:35:09Z",
+      "texto_apresentacao_bytes": 5460,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "Centuriao",
+      "publico": true,
+      "linguagem": null,
+      "descricao": "ESP32-C3 device that senses movement in a room through the Wi-Fi signal and warns you.",
+      "endereco": "https://github.com/gazzire/Centuriao",
+      "atualizado_em": "2026-12-30T15:58:46Z",
+      "texto_apresentacao_bytes": 1099,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "EXP32Pro",
+      "publico": true,
+      "linguagem": "C",
+      "descricao": "Free ESP32 expert skill for coding agents: all chips, flash backup, reverse engineering",
+      "endereco": "https://github.com/gazzire/EXP32Pro",
+      "atualizado_em": "2026-12-30T01:57:12Z",
+      "texto_apresentacao_bytes": 1468,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "HUBPro",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "HUBPro: a tool that gives Claude new powers. Free, read only.",
+      "endereco": "https://github.com/gazzire/HUBPro",
+      "atualizado_em": "2026-12-29T18:57:46Z",
+      "texto_apresentacao_bytes": 2556,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "GHOSTdroidSHELL",
+      "publico": true,
+      "linguagem": "Java",
+      "descricao": "Android app that operates your phone through Accessibility, step by step, with your approval. Works with Claude or Gemini, using your own API key.",
+      "endereco": "https://github.com/gazzire/GHOSTdroidSHELL",
+      "atualizado_em": "2026-12-29T17:31:38Z",
+      "texto_apresentacao_bytes": 3168,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "DEVPro",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Code review that runs on your computer: exposed keys, SQL injection, XSS",
+      "endereco": "https://github.com/gazzire/DEVPro",
+      "atualizado_em": "2026-12-29T13:12:56Z",
+      "texto_apresentacao_bytes": 11297,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "on-off-claude",
+      "publico": true,
+      "linguagem": "JavaScript",
+      "descricao": "Find unused MCP servers, plugins and skills in Claude Code",
+      "endereco": "https://github.com/gazzire/on-off-claude",
+      "atualizado_em": "2026-12-29T03:09:23Z",
+      "texto_apresentacao_bytes": 1368,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "SAVEgitHUB-modelo",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "A daily tidy-up of all your GitHub repositories, with a report by email.",
+      "endereco": "https://github.com/gazzire/SAVEgitHUB-modelo",
+      "atualizado_em": "2026-12-28T22:12:13Z",
+      "texto_apresentacao_bytes": 1931,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "MAPro",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Find businesses on Google Maps by state, city, neighborhood and niche, with a built-in CRM.",
+      "endereco": "https://github.com/gazzire/MAPro",
+      "atualizado_em": "2026-12-28T20:36:52Z",
+      "texto_apresentacao_bytes": 11413,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "SYSPro",
+      "publico": true,
+      "linguagem": "PowerShell",
+      "descricao": "Free disk space and repair Windows with one PowerShell script and a simple window.",
+      "endereco": "https://github.com/gazzire/SYSPro",
+      "atualizado_em": "2026-12-28T20:13:28Z",
+      "texto_apresentacao_bytes": 2779,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "DUOPro",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "DUOPro: see what a program, APK, folder or website is made of, in plain English or Portuguese.",
+      "endereco": "https://github.com/gazzire/DUOPro",
+      "atualizado_em": "2026-12-28T01:51:16Z",
+      "texto_apresentacao_bytes": 8843,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "NASPro",
+      "publico": true,
+      "linguagem": "JavaScript",
+      "descricao": "Personal home media center on an old Android phone",
+      "endereco": "https://github.com/gazzire/NASPro",
+      "atualizado_em": "2026-12-24T22:58:58Z",
+      "texto_apresentacao_bytes": 789,
+      "estado": "texto curto"
+    },
+    {
+      "nome": "gazmap",
+      "publico": true,
+      "linguagem": "Dart",
+      "descricao": "GAZMAP: free, open and offline trail app. POWERED BY GAZIRE · gazire.com.br/gazmap",
+      "endereco": "https://github.com/gazzire/gazmap",
+      "atualizado_em": "2026-12-24T17:03:22Z",
+      "texto_apresentacao_bytes": 4795,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "Anti-surto",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Guardrail bot against AI hallucination. Checks scope, idea and process before the answer goes out. Pure Python, local and free, with test cases.",
+      "endereco": "https://github.com/gazzire/Anti-surto",
+      "atualizado_em": "2026-12-24T17:03:02Z",
+      "texto_apresentacao_bytes": 17961,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "Conexao-viva",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Live Connection: connects apps, runs the answer through the Anti Surto and Auditoria Sentinela gates and returns a single verdict.",
+      "endereco": "https://github.com/gazzire/Conexao-viva",
+      "atualizado_em": "2026-12-24T17:02:45Z",
+      "texto_apresentacao_bytes": 6324,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "Auditoria-sentinela",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Independent auditor that checks an AI agent's answer before it reaches you. No unproven number, date, price, link or action gets through. Pure Python, no dependencies.",
+      "endereco": "https://github.com/gazzire/Auditoria-sentinela",
+      "atualizado_em": "2026-12-24T17:02:37Z",
+      "texto_apresentacao_bytes": 25132,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "Atalaia",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Warns you before danger gets in: scans MCP servers, skills and AI agents before install, on your computer, without running the download.",
+      "endereco": "https://github.com/gazzire/Atalaia",
+      "atualizado_em": "2026-12-24T17:02:22Z",
+      "texto_apresentacao_bytes": 2997,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "MCPro",
+      "publico": true,
+      "linguagem": "PowerShell",
+      "descricao": "Create your own MCP just by talking to AI, no coding. Connects folders, databases, APIs and websites, always read-only.",
+      "endereco": "https://github.com/gazzire/MCPro",
+      "atualizado_em": "2026-12-24T17:02:06Z",
+      "texto_apresentacao_bytes": 5212,
+      "estado": "texto completo"
+    },
+    {
+      "nome": "REVIbrasil",
+      "publico": true,
+      "linguagem": "Python",
+      "descricao": "Revisor de livros em português do Brasil, para Windows, que funciona sem internet. Lê Word, PDF e InDesign, explica cada apontamento e nunca altera o original.",
+      "endereco": "https://github.com/gazzire/REVIbrasil",
+      "atualizado_em": "2026-12-24T15:57:24Z",
+      "texto_apresentacao_bytes": 2784,
+      "estado": "texto completo"
+    }
+  ]
+}
