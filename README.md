@@ -1,4 +1,4 @@
-![myGIThub](capa-mygithub-animado.gif)
+![myGIThub](capa-mygithub-grande.gif)
 
 # myGIThub
 
